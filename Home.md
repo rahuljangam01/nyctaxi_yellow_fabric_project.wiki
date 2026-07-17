@@ -5,4 +5,23 @@ This project demonstrates an end-to-end data engineering solution built using Mi
 
 The project showcases data ingestion, transformation, orchestration, semantic modeling, and reporting within a single Microsoft Fabric environment.
 
+## Project Objectives
+* Build an end-to-end data pipeline in Microsoft Fabric.
 
+* Implement Medallion Architecture (Landing → Staging → Presentation).
+* Automate data movement using Data Factory Pipelines.
+
+* Clean and transform data using Dataflow Gen2.
+
+* Load curated data into a Warehouse.
+
+* Create a Semantic Model for reporting.
+
+* Develop Power BI dashboards for trip analysis.
+
+
+## Dataset
+
+Dataset: NYC TLC Trip Record Data
+
+Dataset Source : [(https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
