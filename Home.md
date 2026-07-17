@@ -25,3 +25,16 @@ The project showcases data ingestion, transformation, orchestration, semantic mo
 Dataset: NYC TLC Trip Record Data
 
 Dataset Source : [(https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
+
+## Technologies Used
+
+* Microsoft Fabric
+* OneLake
+* Lakehouse
+* Data Factory
+* Dataflow Gen2
+* SQL Warehouse
+* Power BI
+* Semantic Model
+* SQL
+* Medallion Architecture
